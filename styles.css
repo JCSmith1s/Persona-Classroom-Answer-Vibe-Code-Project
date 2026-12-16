@@ -414,6 +414,12 @@ kbd {
 
 .qa-content {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+}
+
+.qa-row {
+  display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
   gap: 22px;
 }
@@ -630,6 +636,11 @@ kbd {
 
   .qa-content {
     grid-column: 2;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .qa-row {
     grid-template-columns: minmax(0, 1fr);
     gap: 14px;
   }
