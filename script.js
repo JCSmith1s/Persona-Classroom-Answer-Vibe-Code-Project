@@ -79,6 +79,70 @@ const answers = [
   { date: "1/27", month: "January", type: "class", topic: "How far personal happiness can spread", answers: ["To friends of friends of friends"] },
 ];
 
+const persona3Answers = [
+  { date: "4/8", month: "April", type: "class", topic: "Which phrase represents summer?", questions: ["Which of the three expressions is a symbol of summer?"], answers: ["Vivid Carp Streamers"] },
+  { date: "4/18", month: "April", type: "class", topic: "Jomon-era middens", questions: ["What do we call the places where people discarded waste in the Jomon period?"], answers: ["Middens"] },
+  { date: "4/27", month: "April", type: "class", topic: "Algebraic spirals", questions: ["Which option is not an algebraic spiral?"], answers: ["A"] },
+
+  { date: "5/6", month: "May", type: "class", topic: "Train pantographs", questions: ["What device helps generate electric power for a train?"], answers: ["A pantograph"] },
+  { date: "5/13", month: "May", type: "class", topic: "Foucault’s rotation experiment", questions: ["Which tool did Léon Foucault use to demonstrate Earth's rotation?"], answers: ["The pendulum"] },
+  { date: "5/15", month: "May", type: "class", topic: "May sickness", questions: ["What is the casual name for “May sickness”?"], answers: ["May Blues"] },
+  { date: "5/19", month: "May", type: "exam", topic: "Midterms: May sickness", questions: ["What is another common name for May sickness?"], answers: ["May Blues"] },
+  { date: "5/20", month: "May", type: "exam", topic: "Midterms: Foucault’s experiment", questions: ["What did Foucault use in his experiment on Earth's rotation?"], answers: ["A pendulum"] },
+  { date: "5/21", month: "May", type: "exam", topic: "Midterms: pantographs", questions: ["What does a pantograph generate?"], answers: ["Electricity"] },
+  { date: "5/22", month: "May", type: "exam", topic: "Midterms: Jomon middens", questions: ["Which historical period used middens most commonly?"], answers: ["Jomon"] },
+
+  { date: "6/15", month: "June", type: "class", topic: "Keen eye", questions: ["Which expression means being able to see things as they really are?"], answers: ["Keen Eye"] },
+  { date: "6/17", month: "June", type: "class", topic: "Origins of magic", questions: ["Which early religious practice gave rise to magic?"], answers: ["Shamanism"] },
+  { date: "6/22", month: "June", type: "class", topic: "The Witch of Agnesi", questions: ["What is another name for this curve?"], answers: ["Witch of Agnesi"] },
+  { date: "6/25", month: "June", type: "class", topic: "The flutter effect", questions: ["What is the name for the vibration caused when bath bubbles hit your body?"], answers: ["The flutter effect"] },
+  { date: "6/29", month: "June", type: "class", topic: "Finding water with natural magic", questions: ["Which form of natural magic is used to locate water?"], answers: ["Dowsing"] },
+
+  { date: "7/3", month: "July", type: "class", topic: "A quote from The Tale of Genji", questions: ["What kind of tale is meant by the quoted line about not reciting a tale before the princess?"], answers: ["About romance"] },
+  { date: "7/8", month: "July", type: "class", topic: "Comma splice", questions: ["Where does the comma splice occur in the example sentence?"], answers: ["Between “time” and “it’s”"] },
+  { date: "7/9", month: "July", type: "class", topic: "Farmers and feudalism", questions: ["What serious problem arose for farmers during the development of feudalism?"], answers: ["Social disparity"] },
+  { date: "7/10", month: "July", type: "class", topic: "Kabbalah", questions: ["What is the esoteric study of Jewish texts called?"], answers: ["Kabbalah"] },
+  { date: "7/11", month: "July", type: "class", topic: "Taira no Masakado and the katana", questions: ["What weapon is said to have been prototyped by Taira no Masakado?"], answers: ["The Katana"] },
+  { date: "7/14", month: "July", type: "exam", topic: "Finals: water divination", questions: ["Which form of magic is used to find water sources?"], answers: ["Dowsing"] },
+  { date: "7/15", month: "July", type: "exam", topic: "Finals: the Witch of Agnesi", questions: ["How did the Witch of Agnesi get the first part of its name?"], answers: ["An error in translation"] },
+  { date: "7/16", month: "July", type: "exam", topic: "Finals: the katana", questions: ["Who designed the katana's prototype?"], answers: ["Taira No Masakado"] },
+  { date: "7/17", month: "July", type: "exam", topic: "Finals: sentence structure", questions: ["What kind of error appears in the sentence?"], answers: ["Comma splice"] },
+
+  { date: "9/1", month: "September", type: "class", topic: "Superconductivity", questions: ["Which electrical property is relevant to superconductivity?"], answers: ["Resistance"] },
+  { date: "9/10", month: "September", type: "class", topic: "“Spill the beans”", questions: ["What does the idiom “spill the beans” mean?"], answers: ["To reveal a secret"] },
+  { date: "9/11", month: "September", type: "class", topic: "The Hermetica", questions: ["Which book helped advance magical studies during the Renaissance?"], answers: ["The Hermetica"] },
+  { date: "9/14", month: "September", type: "class", topic: "“Better half”", questions: ["Who is someone’s “better half”?"], answers: ["Their soulmate"] },
+  { date: "9/26", month: "September", type: "class", topic: "Numerology’s four holy numbers", questions: ["What is the collective name for the four sacred numbers in numerology?"], answers: ["Tetractys"] },
+
+  { date: "10/7", month: "October", type: "class", topic: "Dopamine", questions: ["Which brain hormone is associated with a sense of accomplishment?"], answers: ["Dopamine"] },
+  { date: "10/10", month: "October", type: "class", topic: "Theosophy", questions: ["Who founded Theosophy, which inspired other magical societies?"], answers: ["Helena Blavatsky"] },
+  { date: "10/13", month: "October", type: "exam", topic: "Midterms: dopamine", questions: ["What can result from producing too much dopamine?"], answers: ["Addiction"] },
+  { date: "10/14", month: "October", type: "exam", topic: "Midterms: numerology", questions: ["Who is often considered the first numerologist and namesake of a mathematical theorem?"], answers: ["Pythagoras"] },
+  { date: "10/15", month: "October", type: "exam", topic: "Midterms: superconductivity", questions: ["What occurs when electrical resistance reaches zero?"], answers: ["Superconductivity"] },
+  { date: "10/16", month: "October", type: "exam", topic: "Midterms: “spill the beans”", questions: ["What does “spill the beans” mean?"], answers: ["To reveal a secret"] },
+  { date: "10/19", month: "October", type: "class", topic: "The origin of zero", questions: ["Where did the number zero originate?"], answers: ["India"] },
+  { date: "10/22", month: "October", type: "class", topic: "The month of April", questions: ["Which Roman goddess may have inspired the name of April?"], answers: ["Venus"] },
+  { date: "10/26", month: "October", type: "class", topic: "The month with gods", questions: ["Which Japanese region calls October the month with gods?"], answers: ["Izumo"] },
+  { date: "10/30", month: "October", type: "class", topic: "Baked sweet potatoes", questions: ["Which enzyme helps bring out sweetness in baked sweet potatoes?"], answers: ["Beta-amylase"] },
+
+  { date: "11/7", month: "November", type: "class", topic: "Ancient Indian texts", questions: ["Which ancient Indian magical text was mentioned in class?"], answers: ["The Upanishads"] },
+  { date: "11/12", month: "November", type: "class", topic: "The Pillow Book", questions: ["What was Sei Shounagon describing with the phrase “Winter, early mornings”?"], answers: ["Her favorite time in winter"] },
+  { date: "11/30", month: "November", type: "class", topic: "The Tale of Genji", questions: ["What did Genji compare Murasaki-no-Ue to in his poem?"], answers: ["The cherry blossom"] },
+
+  { date: "12/7", month: "December", type: "class", topic: "The ozone layer", questions: ["What is the stratospheric layer made up of molecules containing three oxygen atoms called?"], answers: ["The ozone layer"] },
+  { date: "12/9", month: "December", type: "class", topic: "Himiko’s magic", questions: ["What kind of sorcery was Himiko said to use?"], answers: ["Kido"] },
+  { date: "12/11", month: "December", type: "class", topic: "Irregular plural nouns", questions: ["Which option is an irregular plural noun?"], answers: ["Lives"] },
+  { date: "12/14", month: "December", type: "exam", topic: "Finals: the origin of zero", questions: ["Which item originated in India?"], answers: ["The number zero"] },
+  { date: "12/15", month: "December", type: "exam", topic: "Finals: sweet potato enzymes", questions: ["Which disaccharide forms when beta-amylase reacts with starch in sweet potatoes?"], answers: ["Maltose"] },
+  { date: "12/16", month: "December", type: "exam", topic: "Finals: the month of April", questions: ["Which Roman goddess may have inspired the name of April?"], answers: ["Venus"] },
+  { date: "12/17", month: "December", type: "exam", topic: "Finals: The Tale of Genji", questions: ["Who did Hikaru Genji compare to cherry blossoms?"], answers: ["Murasaki-no-Ue"] },
+  { date: "12/18", month: "December", type: "exam", topic: "Finals: plural nouns", questions: ["Which word is an incorrect plural form?"], answers: ["Geeses"] },
+  { date: "12/22", month: "December", type: "class", topic: "Euphoria", questions: ["What is the feeling of joy after a near-death experience called?"], answers: ["Euphoria"] },
+
+  { date: "1/8", month: "January", type: "class", topic: "A New Year’s quote", questions: ["Where is the destination described as the index of a New Year’s journey?"], answers: ["The underworld"] },
+  { date: "1/18", month: "January", type: "class", topic: "Greek sorceresses", questions: ["Besides Medea, which other Greek sorceress was mentioned?"], answers: ["Circe"] },
+];
+
 const askersByDate = {
   "4/12": "Mr. Ushimaru",
   "4/19": "Mr. Hiruta",
@@ -150,9 +214,69 @@ const askersByDate = {
   "1/27": "Mr. Hiruta",
 };
 
+const persona3AskersByDate = {
+  "4/8": "Ms. Toriumi",
+  "4/18": "Mr. Ono",
+  "4/27": "Ms. Miyahara",
+  "5/6": "Ms. Ounishi",
+  "5/13": "Mr. Takenozuka",
+  "5/15": "Mrs. Terauchi",
+  "5/19": "Exam paper",
+  "5/20": "Exam paper",
+  "5/21": "Exam paper",
+  "5/22": "Exam paper",
+  "6/15": "Ms. Toriumi",
+  "6/17": "Mr. Edogawa",
+  "6/22": "Mrs. Terauchi",
+  "6/25": "Mr. Takenozuka",
+  "6/29": "Mr. Edogawa",
+  "7/3": "Mr. Ekoda",
+  "7/8": "Ms. Toriumi",
+  "7/9": "Mr. Ono",
+  "7/10": "Mr. Edogawa",
+  "7/11": "Mr. Ono",
+  "7/14": "Exam paper",
+  "7/15": "Exam paper",
+  "7/16": "Exam paper",
+  "7/17": "Exam paper",
+  "9/1": "Mr. Takenozuka",
+  "9/10": "Mrs. Terauchi",
+  "9/11": "Mr. Edogawa",
+  "9/14": "Mrs. Terauchi",
+  "9/26": "Mr. Edogawa",
+  "10/7": "Ms. Ounishi",
+  "10/10": "Mr. Edogawa",
+  "10/13": "Exam paper",
+  "10/14": "Exam paper",
+  "10/15": "Exam paper",
+  "10/16": "Exam paper",
+  "10/19": "Ms. Miyahara",
+  "10/22": "Mrs. Terauchi",
+  "10/26": "Ms. Toriumi",
+  "10/30": "Ms. Ounishi",
+  "11/7": "Mr. Edogawa",
+  "11/12": "Mr. Ekoda",
+  "11/30": "Mr. Ekoda",
+  "12/7": "Ms. Ounishi",
+  "12/9": "Mr. Edogawa",
+  "12/11": "Ms. Toriumi",
+  "12/14": "Exam paper",
+  "12/15": "Exam paper",
+  "12/16": "Exam paper",
+  "12/17": "Exam paper",
+  "12/18": "Exam paper",
+  "12/22": "Mr. Edogawa",
+  "1/8": "Ms. Toriumi",
+  "1/18": "Mr. Edogawa",
+};
+
 const datesMissingAskers = answers.filter((entry) => !askersByDate[entry.date]);
 if (datesMissingAskers.length > 0) {
   throw new Error(`Missing question asker for: ${datesMissingAskers.map((entry) => entry.date).join(", ")}`);
+}
+const persona3DatesMissingAskers = persona3Answers.filter((entry) => !persona3AskersByDate[entry.date]);
+if (persona3DatesMissingAskers.length > 0) {
+  throw new Error(`Missing Persona 3 Reload question asker for: ${persona3DatesMissingAskers.map((entry) => entry.date).join(", ")}`);
 }
 
 const searchInput = document.querySelector("#search-input");
@@ -161,11 +285,83 @@ const monthNav = document.querySelector("#month-nav");
 const resultCount = document.querySelector("#result-count");
 const emptyState = document.querySelector("#empty-state");
 const filterButtons = [...document.querySelectorAll(".filter-button")];
+const gameButtons = [...document.querySelectorAll(".game-button")];
 let activeMonth = "All";
 let activeType = "all";
+let activeGame = "persona5";
+
+const gameSettings = {
+  persona5: {
+    title: "Persona 5 Royal",
+    brand: "ROYAL",
+    mark: "P5",
+    eyebrow: "TOKYO · SHUJIN ACADEMY",
+    stamp: "THE PHANTOM",
+    symbol: "★",
+    source: "https://www.polygon.com/persona-5-royal-guide-walkthrough/2020/3/31/21192788/questions-answers-quizzes-exams-midterm-final-classroom/",
+    answerSource: "https://www.polygon.com/persona-5-royal-guide-walkthrough/2020/3/31/21192788/questions-answers-quizzes-exams-midterm-final-classroom/",
+    total: answers.length,
+    footer: "Fan-made study reference. Persona 5 Royal is a game by ATLUS.",
+  },
+  persona3: {
+    title: "Persona 3 Reload",
+    brand: "RELOAD",
+    mark: "P3",
+    eyebrow: "IWATODAI · GEKKOUKAN HIGH",
+    stamp: "S.E.E.S.",
+    symbol: "◒",
+    source: "https://www.polygon.com/guides/24048300/persona-3-reload-classroom-answers-questions-quizzes-exams-midterm-final-classroom-p3r/",
+    answerSource: "https://www.polygon.com/guides/24048300/persona-3-reload-classroom-answers-questions-quizzes-exams-midterm-final-classroom-p3r/",
+    total: persona3Answers.length,
+    footer: "Fan-made study reference. Persona 3 Reload is a game by ATLUS.",
+  },
+};
+
+function getActiveAnswers() {
+  return activeGame === "persona3" ? persona3Answers : answers;
+}
+
+function setActiveGame(game) {
+  activeGame = game;
+  const settings = gameSettings[game];
+  document.body.classList.toggle("persona-3", game === "persona3");
+  document.title = `Classroom Answers — ${settings.title}`;
+  document.querySelector("#brand-title").textContent = settings.brand;
+  document.querySelectorAll(".footer-brand-title").forEach((element) => {
+    element.textContent = settings.brand;
+  });
+  document.querySelectorAll(".game-mark").forEach((element) => {
+    element.textContent = settings.mark;
+  });
+  document.querySelector("#hero-eyebrow").textContent = settings.eyebrow;
+  document.querySelector("#stamp-top").textContent = settings.stamp;
+  document.querySelector("#stamp-symbol").textContent = settings.symbol;
+  document.querySelector("#hero-index").textContent = `01 — ${settings.total}`;
+  document.querySelector("#source-link").href = settings.source;
+  document.querySelector("#footer-source").href = settings.answerSource;
+  document.querySelector("#footer-description").textContent = settings.footer;
+  document.querySelector("#theme-color").content = game === "persona3" ? "#091421" : "#111216";
+  gameButtons.forEach((button) => {
+    const selected = button.dataset.game === game;
+    button.classList.toggle("is-active", selected);
+    button.setAttribute("aria-pressed", String(selected));
+  });
+
+  searchInput.value = "";
+  activeMonth = "All";
+  activeType = "all";
+  filterButtons.forEach((button) => {
+    const selected = button.dataset.filter === "all";
+    button.classList.toggle("is-active", selected);
+    button.setAttribute("aria-pressed", String(selected));
+  });
+  makeMonthNavigation();
+  renderAnswers();
+}
 
 function makeMonthNavigation() {
-  const months = ["All", ...monthNames];
+  const availableMonths = monthNames.filter((month) => getActiveAnswers().some((entry) => entry.month === month));
+  const months = ["All", ...availableMonths];
   monthNav.innerHTML = months
     .map((month) => `<button class="month-button${month === activeMonth ? " is-active" : ""}" type="button" data-month="${month}" aria-pressed="${month === activeMonth}">${month}</button>`)
     .join("");
@@ -181,7 +377,7 @@ monthNav.addEventListener("click", (event) => {
 
 function getVisibleAnswers() {
   const query = searchInput.value.trim().toLocaleLowerCase();
-  return answers.filter((entry) => {
+  return getActiveAnswers().filter((entry) => {
     const matchesMonth = activeMonth === "All" || entry.month === activeMonth;
     const matchesType = activeType === "all" || entry.type === activeType;
     const searchableText = `${entry.date} ${entry.month} ${entry.topic} ${(entry.questions || []).join(" ")} ${entry.answers.join(" ")}`.toLocaleLowerCase();
@@ -215,16 +411,18 @@ function renderAnswers() {
         </div>
       </div>`;
     }).join("");
+    const askerMap = activeGame === "persona3" ? persona3AskersByDate : askersByDate;
+    const askerInfo = `<div class="asker-info">
+        <span class="asker-label">${entry.type === "exam" ? "Question source" : "Asked by"}</span>
+        <span class="asker-name">${askerMap[entry.date]}</span>
+      </div>`;
 
     return `${heading}
       <article class="answer-card">
         <div class="date-block">
           <span class="date">${entry.date}</span>
           <span class="date-label">${entry.month} ${entry.date.split("/")[1]}</span>
-          <div class="asker-info">
-            <span class="asker-label">${entry.type === "exam" ? "Question source" : "Asked by"}</span>
-            <span class="asker-name">${askersByDate[entry.date]}</span>
-          </div>
+          ${askerInfo}
         </div>
         <div class="qa-content">${questionAnswerMarkup}</div>
         <span class="type-badge${entry.type === "exam" ? " exam" : ""}">${entry.type === "exam" ? "Exam" : "Class"}</span>
@@ -250,6 +448,10 @@ filterButtons.forEach((button) => {
 });
 
 searchInput.addEventListener("input", renderAnswers);
+
+gameButtons.forEach((button) => {
+  button.addEventListener("click", () => setActiveGame(button.dataset.game));
+});
 
 document.addEventListener("keydown", (event) => {
   if (event.key === "/" && !["INPUT", "TEXTAREA"].includes(document.activeElement.tagName)) {

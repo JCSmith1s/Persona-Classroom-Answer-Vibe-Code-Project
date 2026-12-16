@@ -30,6 +30,21 @@ body {
   color: var(--text);
 }
 
+body.persona-3 {
+  --background: #091421;
+  --surface: #101f2e;
+  --surface-raised: #172a3d;
+  --border: #294056;
+  --text: #edf6ff;
+  --muted: #a4b7c8;
+  --red: #45b8f5;
+  --red-dark: #167db5;
+  --green: #b6e2ff;
+  background:
+    radial-gradient(ellipse at 86% 12%, rgb(31 137 204 / 20%), transparent 29rem),
+    var(--background);
+}
+
 button,
 input {
   font: inherit;
@@ -58,6 +73,7 @@ a {
 
 .topbar {
   height: 76px;
+  gap: 18px;
   border-bottom: 1px solid rgb(255 255 255 / 8%);
 }
 
@@ -80,9 +96,43 @@ a {
   transform: skew(-8deg);
 }
 
+body.persona-3 .brand-mark {
+  background: #45b8f5;
+}
+
 .brand-muted {
   color: #777780;
   font-weight: 500;
+}
+
+.game-nav {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-left: auto;
+  padding: 4px;
+  border: 1px solid var(--border);
+  background: rgb(0 0 0 / 14%);
+}
+
+.game-button {
+  padding: 9px 12px;
+  border: 0;
+  background: transparent;
+  color: #a7a5ad;
+  cursor: pointer;
+  font-size: 10px;
+  font-weight: 700;
+  transition: background 150ms ease, color 150ms ease;
+}
+
+.game-button:hover {
+  color: var(--text);
+}
+
+.game-button.is-active {
+  background: var(--red);
+  color: white;
 }
 
 .source-link,
@@ -119,6 +169,10 @@ a {
   border: 1px solid rgb(240 68 70 / 16%);
   content: "";
   transform: rotate(28deg) skew(-7deg);
+}
+
+body.persona-3 .hero::after {
+  border-color: rgb(69 184 245 / 16%);
 }
 
 .hero-copy {
@@ -205,6 +259,10 @@ h1 span {
   border: 1px solid rgb(240 68 70 / 53%);
   color: var(--red);
   transform: translateY(-50%) rotate(9deg);
+}
+
+body.persona-3 .hero-stamp {
+  border-color: rgb(69 184 245 / 53%);
 }
 
 .stamp-symbol {
@@ -521,6 +579,11 @@ kbd {
   color: #ff8585;
 }
 
+body.persona-3 .type-badge.exam {
+  border-color: rgb(69 184 245 / 48%);
+  color: #8bd5ff;
+}
+
 .empty-state {
   padding: 70px 20px;
   color: var(--muted);
@@ -594,7 +657,23 @@ kbd {
   }
 
   .topbar {
-    height: 64px;
+    height: auto;
+    min-height: 64px;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 11px 0;
+  }
+
+  .game-nav {
+    order: 3;
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .game-button {
+    flex: 1;
+    padding: 9px 6px;
+    font-size: 9px;
   }
 
   .source-link {

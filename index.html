@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#111216" />
+    <meta name="theme-color" content="#111216" id="theme-color" />
     <meta
       name="description"
-      content="A searchable date-by-date reference for Persona 5 Royal classroom and exam answers."
+      content="A searchable date-by-date reference for Persona 5 Royal and Persona 3 Reload classroom and exam answers."
     />
     <title>Classroom Answers — Persona 5 Royal</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -22,10 +22,14 @@
     <div class="page-shell">
       <header class="topbar">
         <a class="brand" href="#" aria-label="Classroom Answers home">
-          <span class="brand-mark" aria-hidden="true">P5</span>
-          <span>ROYAL<span class="brand-muted"> / STUDY FILE</span></span>
+          <span class="brand-mark game-mark" aria-hidden="true">P5</span>
+          <span><span id="brand-title">ROYAL</span><span class="brand-muted"> / STUDY FILE</span></span>
         </a>
-        <a class="source-link" href="https://www.polygon.com/persona-5-royal-guide-walkthrough/2020/3/31/21192788/questions-answers-quizzes-exams-midterm-final-classroom/" target="_blank" rel="noreferrer">
+        <nav class="game-nav" aria-label="Choose a Persona game">
+          <button class="game-button is-active" data-game="persona5" type="button" aria-pressed="true">Persona 5 Royal</button>
+          <button class="game-button" data-game="persona3" type="button" aria-pressed="false">Persona 3 Reload</button>
+        </nav>
+        <a class="source-link" id="source-link" href="https://www.polygon.com/persona-5-royal-guide-walkthrough/2020/3/31/21192788/questions-answers-quizzes-exams-midterm-final-classroom/" target="_blank" rel="noreferrer">
           SOURCE GUIDE <span aria-hidden="true">↗</span>
         </a>
       </header>
@@ -33,7 +37,7 @@
       <main>
         <section class="hero" aria-labelledby="page-title">
           <div class="hero-copy">
-            <p class="eyebrow"><span class="eyebrow-dot"></span> TOKYO · SHUJIN ACADEMY</p>
+            <p class="eyebrow"><span class="eyebrow-dot"></span> <span id="hero-eyebrow">TOKYO · SHUJIN ACADEMY</span></p>
             <h1 id="page-title">Classroom<br /><span>Answers.</span></h1>
             <p class="hero-description">
               Every class question and exam answer, organized by date. Find what you need before the bell rings.
@@ -41,11 +45,11 @@
             <a class="jump-link" href="#answer-list">BROWSE THE ANSWERS <span aria-hidden="true">↓</span></a>
           </div>
           <div class="hero-stamp" aria-hidden="true">
-            <span class="stamp-top">THE PHANTOM</span>
-            <span class="stamp-symbol">★</span>
+            <span class="stamp-top" id="stamp-top">THE PHANTOM</span>
+            <span class="stamp-symbol" id="stamp-symbol">★</span>
             <span class="stamp-bottom">STUDY GUIDE</span>
           </div>
-          <div class="hero-index" aria-hidden="true">01 — 68</div>
+          <div class="hero-index" id="hero-index" aria-hidden="true">01 — 68</div>
         </section>
 
         <section class="answer-section" id="answer-list" aria-labelledby="list-title">
@@ -83,12 +87,12 @@
 
       <footer class="footer">
         <a class="brand footer-brand" href="#" aria-label="Back to top">
-          <span class="brand-mark" aria-hidden="true">P5</span>
-          <span>ROYAL<span class="brand-muted"> / STUDY FILE</span></span>
+          <span class="brand-mark game-mark" aria-hidden="true">P5</span>
+          <span><span class="footer-brand-title">ROYAL</span><span class="brand-muted"> / STUDY FILE</span></span>
         </a>
-        <p>Fan-made study reference. Persona 5 Royal is a game by ATLUS.</p>
-        <a class="footer-source" href="https://www.polygon.com/persona-5-royal-guide-walkthrough/2020/3/31/21192788/questions-answers-quizzes-exams-midterm-final-classroom/" target="_blank" rel="noreferrer">Answers: Polygon ↗</a>
-        <a class="footer-source" href="https://megamitensei.fandom.com/wiki/Class" target="_blank" rel="noreferrer">Teacher names: Megami Tensei Wiki ↗</a>
+        <p id="footer-description">Fan-made study reference. Persona 5 Royal is a game by ATLUS.</p>
+        <a class="footer-source" id="footer-source" href="https://www.polygon.com/persona-5-royal-guide-walkthrough/2020/3/31/21192788/questions-answers-quizzes-exams-midterm-final-classroom/" target="_blank" rel="noreferrer">Answers: Polygon ↗</a>
+        <a class="footer-source" id="teacher-source" href="https://megamitensei.fandom.com/wiki/Class" target="_blank" rel="noreferrer">Teacher names: Megami Tensei Wiki ↗</a>
       </footer>
     </div>
   </body>
