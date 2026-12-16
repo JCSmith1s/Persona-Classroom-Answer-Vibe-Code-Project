@@ -79,6 +79,82 @@ const answers = [
   { date: "1/27", month: "January", type: "class", topic: "How far personal happiness can spread", answers: ["To friends of friends of friends"] },
 ];
 
+const askersByDate = {
+  "4/12": "Mr. Ushimaru",
+  "4/19": "Mr. Hiruta",
+  "4/23": "Mr. Inui",
+  "4/25": "Ann",
+  "4/27": "Ms. Usami",
+  "4/30": "Morgana",
+  "5/7": "Ms. Kawakami",
+  "5/10": "Mr. Inui",
+  "5/11": "Exam paper",
+  "5/12": "Exam paper",
+  "5/13": "Exam paper",
+  "5/16": "Dr. Maruki",
+  "5/19": "Mr. Inui",
+  "5/21": "Ms. Usami",
+  "5/23": "Ms. Chouno",
+  "5/26": "Ms. Kawakami",
+  "5/31": "Mr. Inui",
+  "6/4": "Dr. Maruki",
+  "6/7": "Mr. Hiruta",
+  "6/8": "Dr. Maruki",
+  "6/13": "Mr. Inui",
+  "6/15": "Mr. Ushimaru",
+  "6/20": "Ms. Usami",
+  "6/23": "Mr. Inui",
+  "6/27": "Ms. Chouno",
+  "6/29": "Ms. Kawakami",
+  "7/1": "Mr. Inui",
+  "7/4": "Ms. Chouno",
+  "7/7": "Ms. Kawakami",
+  "7/9": "Ms. Usami",
+  "7/11": "Dr. Maruki",
+  "7/12": "Mr. Inui",
+  "7/13": "Exam paper",
+  "7/14": "Exam paper",
+  "7/15": "Exam paper",
+  "9/3": "Mr. Inui",
+  "9/6": "Dr. Maruki",
+  "9/14": "Mr. Inui",
+  "9/17": "Ms. Chouno",
+  "9/21": "Ms. Kawakami",
+  "9/24": "Ms. Usami",
+  "9/28": "Morgana",
+  "9/29": "Mr. Ushimaru",
+  "10/3": "Mr. Hiruta",
+  "10/6": "Mr. Inui",
+  "10/11": "Ms. Usami",
+  "10/17": "Exam paper",
+  "10/18": "Exam paper",
+  "10/19": "Exam paper",
+  "10/22": "Ms. Usami",
+  "10/24": "Dr. Maruki",
+  "11/2": "Mr. Inui",
+  "11/4": "Ms. Chouno",
+  "11/8": "Mr. Ushimaru",
+  "11/10": "Ms. Kawakami",
+  "11/12": "Mr. Hiruta",
+  "11/14": "Mr. Ushimaru",
+  "11/15": "Mr. Inui",
+  "11/17": "Ms. Usami",
+  "12/20": "Exam paper",
+  "12/21": "Exam paper",
+  "12/22": "Exam paper",
+  "1/11": "Mr. Inui",
+  "1/14": "Ms. Kawakami",
+  "1/18": "Mr. Inui",
+  "1/20": "Mr. Ushimaru",
+  "1/24": "Ms. Chouno",
+  "1/27": "Mr. Hiruta",
+};
+
+const datesMissingAskers = answers.filter((entry) => !askersByDate[entry.date]);
+if (datesMissingAskers.length > 0) {
+  throw new Error(`Missing question asker for: ${datesMissingAskers.map((entry) => entry.date).join(", ")}`);
+}
+
 const searchInput = document.querySelector("#search-input");
 const cardList = document.querySelector("#answer-cards");
 const monthNav = document.querySelector("#month-nav");
@@ -145,6 +221,10 @@ function renderAnswers() {
         <div class="date-block">
           <span class="date">${entry.date}</span>
           <span class="date-label">${entry.month} ${entry.date.split("/")[1]}</span>
+          <div class="asker-info">
+            <span class="asker-label">${entry.type === "exam" ? "Question source" : "Asked by"}</span>
+            <span class="asker-name">${askersByDate[entry.date]}</span>
+          </div>
         </div>
         <div class="qa-content">${questionAnswerMarkup}</div>
         <span class="type-badge${entry.type === "exam" ? " exam" : ""}">${entry.type === "exam" ? "Exam" : "Class"}</span>
