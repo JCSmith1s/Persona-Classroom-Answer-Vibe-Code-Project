@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111216" />
+    <meta
+      name="description"
+      content="A searchable date-by-date reference for Persona 5 Royal classroom and exam answers."
+    />
+    <title>Classroom Answers — Persona 5 Royal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Classroom Answers home">
+          <span class="brand-mark" aria-hidden="true">P5</span>
+          <span>ROYAL<span class="brand-muted"> / STUDY FILE</span></span>
+        </a>
+        <a class="source-link" href="https://www.polygon.com/persona-5-royal-guide-walkthrough/2020/3/31/21192788/questions-answers-quizzes-exams-midterm-final-classroom/" target="_blank" rel="noreferrer">
+          SOURCE GUIDE <span aria-hidden="true">↗</span>
+        </a>
+      </header>
+
+      <main>
+        <section class="hero" aria-labelledby="page-title">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> TOKYO · SHUJIN ACADEMY</p>
+            <h1 id="page-title">Classroom<br /><span>Answers.</span></h1>
+            <p class="hero-description">
+              Every class question and exam answer, organized by date. Find what you need before the bell rings.
+            </p>
+            <a class="jump-link" href="#answer-list">BROWSE THE ANSWERS <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-stamp" aria-hidden="true">
+            <span class="stamp-top">THE PHANTOM</span>
+            <span class="stamp-symbol">★</span>
+            <span class="stamp-bottom">STUDY GUIDE</span>
+          </div>
+          <div class="hero-index" aria-hidden="true">01 — 68</div>
+        </section>
+
+        <section class="answer-section" id="answer-list" aria-labelledby="list-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow section-eyebrow">YOUR QUICK REFERENCE</p>
+              <h2 id="list-title">The answer key<span class="red-period">.</span></h2>
+            </div>
+            <p class="result-count" id="result-count" aria-live="polite"></p>
+          </div>
+
+          <div class="controls">
+            <label class="search-box">
+              <span class="search-icon" aria-hidden="true">⌕</span>
+              <span class="sr-only">Search dates, topics, or answers</span>
+              <input id="search-input" type="search" placeholder="Search a date, topic, or answer..." autocomplete="off" />
+              <kbd>/</kbd>
+            </label>
+            <div class="filter-group" role="group" aria-label="Filter by question type">
+              <button class="filter-button is-active" data-filter="all" type="button" aria-pressed="true">All</button>
+              <button class="filter-button" data-filter="class" type="button" aria-pressed="false">Class</button>
+              <button class="filter-button" data-filter="exam" type="button" aria-pressed="false">Exams</button>
+            </div>
+          </div>
+
+          <nav class="month-nav" id="month-nav" aria-label="Jump to a month"></nav>
+          <div class="answer-list" id="answer-cards"></div>
+          <div class="empty-state" id="empty-state" hidden>
+            <span aria-hidden="true">◎</span>
+            <h3>No answers found</h3>
+            <p>Try a different search or clear the selected filters.</p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <a class="brand footer-brand" href="#" aria-label="Back to top">
+          <span class="brand-mark" aria-hidden="true">P5</span>
+          <span>ROYAL<span class="brand-muted"> / STUDY FILE</span></span>
+        </a>
+        <p>Fan-made study reference. Persona 5 Royal is a game by ATLUS.</p>
+        <a class="footer-source" href="https://www.polygon.com/persona-5-royal-guide-walkthrough/2020/3/31/21192788/questions-answers-quizzes-exams-midterm-final-classroom/" target="_blank" rel="noreferrer">Answers sourced from Polygon ↗</a>
+      </footer>
+    </div>
+  </body>
+</html>
