@@ -120,7 +120,7 @@ function renderAnswers() {
     const heading = entry.month !== lastMonth ? `<h3 class="month-heading">${entry.month}</h3>` : "";
     lastMonth = entry.month;
     const answersMarkup = entry.answers
-      .map((answer, index) => `<li>${entry.answers.length > 1 ? `<span class="answer-number">${index + 1}.</span>` : ""}${answer}</li>`)
+      .map((answer, index) => `<li>${entry.answers.length > 1 ? `<span class="answer-number">Answer ${index + 1}</span>` : ""}${answer}</li>`)
       .join("");
 
     return `${heading}
@@ -129,9 +129,15 @@ function renderAnswers() {
           <span class="date">${entry.date}</span>
           <span class="date-label">${entry.month} ${entry.date.split("/")[1]}</span>
         </div>
-        <div class="answer-content">
-          <h3>${entry.topic}</h3>
-          <ul class="answer-items">${answersMarkup}</ul>
+        <div class="qa-content">
+          <div class="qa-block question-block">
+            <span class="qa-label">Question</span>
+            <h4 class="question-text">${entry.topic}</h4>
+          </div>
+          <div class="qa-block answer-block">
+            <span class="qa-label">${entry.answers.length > 1 ? "Answers · in order" : "Answer"}</span>
+            <ul class="answer-items">${answersMarkup}</ul>
+          </div>
         </div>
         <span class="type-badge${entry.type === "exam" ? " exam" : ""}">${entry.type === "exam" ? "Exam" : "Class"}</span>
       </article>`;
