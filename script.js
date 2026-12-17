@@ -1,4 +1,4 @@
-const monthNames = ["April", "May", "June", "July", "September", "October", "November", "December", "January"];
+const monthNames = ["April", "May", "June", "July", "September", "October", "November", "December", "January", "February"];
 
 const answers = [
   { date: "4/12", month: "April", type: "class", topic: "Devil's Dictionary", answers: ["Villains"] },
@@ -143,6 +143,90 @@ const persona3Answers = [
   { date: "1/18", month: "January", type: "class", topic: "Greek sorceresses", questions: ["Besides Medea, which other Greek sorceress was mentioned?"], answers: ["Circe"] },
 ];
 
+const persona4Answers = [
+  { date: "4/14", month: "April", type: "class", topic: "The year before 1 AD", questions: ["What is the year before 1 AD called?"], answers: ["1 BC"] },
+  { date: "4/18", month: "April", type: "class", topic: "The origin of “alphabet”", questions: ["The word “alphabet” comes from “alpha” and what other word?"], answers: ["Beta"] },
+  { date: "4/20", month: "April", type: "class", topic: "The Wind-Up Bird Chronicle", questions: ["How many parts are there in Murakami’s “The Wind-Up Bird Chronicle?”"], answers: ["Three"] },
+  { date: "4/23", month: "April", type: "class", topic: "The first economic bubble", questions: ["What was the first economic bubble incident in the world?"], answers: ["Tulip mania"] },
+  { date: "4/25", month: "April", type: "class", topic: "Muscle growth after exercise", questions: ["What is it called when you gain more muscle after getting sore through exercise?"], answers: ["Overcompensation"] },
+  { date: "4/26", month: "April", type: "class", topic: "Types of whole numbers", questions: ["Which property of whole numbers doesn’t exist?"], answers: ["Marriage numbers"] },
+  { date: "4/30", month: "April", type: "class", topic: "The solar system’s greatest canyon", questions: ["What is the greatest canyon in the solar system?"], answers: ["Valles Marineris"] },
+
+  { date: "5/7", month: "May", type: "class", topic: "Soseki Natsume’s translation of “I love you”", questions: ["How did Soseki Natsume translate the English phrase “I love you” into Japanese?"], answers: ["“The moon is beautiful, isn’t it?”"] },
+  { date: "5/9", month: "May", type: "exam", topic: "Midterms: exercise and the year before 1 AD", questions: ["What is it called when muscles grow after exercise?", "What is the year before 1 AD called?"], answers: ["Overcompensation", "1 BC"] },
+  { date: "5/10", month: "May", type: "exam", topic: "Midterms: number types and Soseki Natsume", questions: ["Which type of numbers does not exist?", "Who translated “I love you” as “The moon is beautiful, isn’t it?”"], answers: ["Marriage numbers", "Soseki Natsume"] },
+  { date: "5/11", month: "May", type: "exam", topic: "Midterms: Pythagoras and Olympus Mons", questions: ["Who said, “As soon as laws are necessary for men, they are no longer fit for freedom”?", "What is the highest mountain in the solar system?"], answers: ["Pythagoras", "Olympus Mons"] },
+  { date: "5/26", month: "May", type: "class", topic: "How the pyramid slave theory was disproven", questions: ["How was the theory that the pyramids were built by slaves disproven?"], answers: ["Attendance logs"] },
+
+  { date: "6/8", month: "June", type: "class", topic: "Heikin-dai", questions: ["What sport is “heikin-dai”?"], answers: ["Balance beam"] },
+  { date: "6/13", month: "June", type: "class", topic: "Exercise that builds lactic acid", questions: ["What kind of exercise builds up lactic acid in the muscles?"], answers: ["Anaerobics"] },
+  { date: "6/15", month: "June", type: "class", topic: "Morale", questions: ["What is morale?"], answers: ["Cheerfulness of a group"] },
+  { date: "6/20", month: "June", type: "class", topic: "Japan’s first bonus pay", questions: ["In what period did Japan first implement bonus pay?"], answers: ["Meiji"] },
+  { date: "6/27", month: "June", type: "class", topic: "Identity", questions: ["What is identity?"], answers: ["Individuality"] },
+  { date: "6/30", month: "June", type: "class", topic: "A real river", questions: ["Which one of these is the name of a real river?"], answers: ["Pis Pis River"] },
+
+  { date: "7/4", month: "July", type: "class", topic: "Pascal’s “thinking reed” quote", questions: ["Who said, “Man is but a reed, the most feeble thing in nature; but he is a thinking reed”?"], answers: ["Pascal"] },
+  { date: "7/7", month: "July", type: "class", topic: "Gakumon no Susume", questions: ["What is the beginning of “Gakumon no Susume” a reference to?"], answers: ["The U.S. Declaration of Independence"] },
+  { date: "7/13", month: "July", type: "class", topic: "The medical term for brain freeze", questions: ["What is the medical term for brain freeze?"], answers: ["Sphenopalatine ganglioneuralgia"] },
+  { date: "7/14", month: "July", type: "class", topic: "Kukai’s kanji mistake", questions: ["Which famous Heian-era monk famously used a wrong version of this specific kanji?"], answers: ["Kukai"] },
+  { date: "7/15", month: "July", type: "class", topic: "The path of a typhoon", questions: ["Which line can a typhoon never cross?"], answers: ["The equator"] },
+  { date: "7/16", month: "July", type: "class", topic: "The king of hearts", questions: ["What makes the king of hearts look different from the other kings in a standard deck of cards?"], answers: ["He has no mustache"] },
+  { date: "7/19", month: "July", type: "exam", topic: "Finals: morale and heikin-dai", questions: ["What is morale?", "What sport is “heikin-dai”?"], answers: ["Cheerfulness in a group", "Balance beam"] },
+  { date: "7/20", month: "July", type: "exam", topic: "Finals: Kukai’s kanji and bonus pay", questions: ["Which kanji did Kobo make a mistake on?", "In which period did Japan first implement bonus pay?"], answers: ["The first option", "Meiji"] },
+  { date: "7/21", month: "July", type: "exam", topic: "Finals: the king of hearts and Pascal", questions: ["Which king in a deck of cards is missing a mustache?", "Who said, “Man is but a reed, the most feeble thing in nature; but he is a thinking reed”?"], answers: ["King of hearts", "Pascal"] },
+  { date: "7/22", month: "July", type: "exam", topic: "Finals: a real river and Gakumon no Susume", questions: ["Which one of these is the name of a real river?", "What is the beginning of “Gakumon no Susume” a reference to?"], answers: ["Pis Pis River", "The U.S. Declaration of Independence"] },
+
+  { date: "9/1", month: "September", type: "class", topic: "Venison", questions: ["“Venison” is the meat of what animal?"], answers: ["All of the above"] },
+  { date: "9/5", month: "September", type: "class", topic: "Kigo for fall", questions: ["Which of the following is a kigo for fall?"], answers: ["Brisk"] },
+  { date: "9/17", month: "September", type: "class", topic: "History’s shortest war", questions: ["How short was history’s shortest war?"], answers: ["40 minutes"] },
+  { date: "9/20", month: "September", type: "class", topic: "A person aged 90 to 99", questions: ["What do you call somebody who’s between ninety and one hundred years old?"], answers: ["A nonagenarian"] },
+  { date: "9/28", month: "September", type: "class", topic: "The Adam’s apple", questions: ["What part of the human body has an apple in it?"], answers: ["Throat"] },
+
+  { date: "10/4", month: "October", type: "class", topic: "Sports that use an anchor", questions: ["Which of these sports also uses an anchor?"], answers: ["Tug-of-war"] },
+  { date: "10/5", month: "October", type: "class", topic: "Japan on foreign maps", questions: ["Where would you find Japan on a map made in a foreign country?"], answers: ["The right edge"] },
+  { date: "10/8", month: "October", type: "class", topic: "A bird whose name means coward", questions: ["What bird’s name means “coward” in English?"], answers: ["Chicken"] },
+  { date: "10/11", month: "October", type: "class", topic: "Napoleon’s invention", questions: ["What did Napoleon have invented?"], answers: ["Glass jars"] },
+  { date: "10/12", month: "October", type: "class", topic: "The first jack-o’-lantern", questions: ["What vegetable was used to make the first jack-o’-lantern?"], answers: ["Turnips"] },
+  { date: "10/13", month: "October", type: "class", topic: "The fish mentioned in class", questions: ["What kind of fish was the teacher talking about?"], answers: ["Ojisan"] },
+  { date: "10/14", month: "October", type: "exam", topic: "Midterms: the Adam’s apple and Japan on maps", questions: ["What part of the body contains the Adam’s apple?", "Where would you find Japan on a map made in a foreign country?"], answers: ["Throat", "The right edge"] },
+  { date: "10/15", month: "October", type: "exam", topic: "Midterms: the shortest war and venison", questions: ["How short was history’s shortest war?", "“Venison” is the meat of what animal?"], answers: ["40 minutes", "All of the above"] },
+  { date: "10/17", month: "October", type: "exam", topic: "Midterms: pandas and ostriches", questions: ["What is the Japanese name for “panda”?", "Which bird is falsely known for being cowardly in the phrase “to stick one’s head in the sand”?"], answers: ["Black and white bears", "Ostrich"] },
+  { date: "10/18", month: "October", type: "exam", topic: "Midterms: Edo math and Napoleon", questions: ["What was the name of the Wasan textbook that came out in the Edo period?", "What did Napoleon have invented?"], answers: ["Math Girl", "Glass jars"] },
+  { date: "10/19", month: "October", type: "exam", topic: "Midterms: kigo and dragon’s blood", questions: ["Which season is the adjective “brisk” a kigo for?", "What is “Dragon’s Blood”?"], answers: ["Fall", "Plant resin"] },
+
+  { date: "11/1", month: "November", type: "class", topic: "Figure skating", questions: ["What does the “figure” in “figure skating” refer to?"], answers: ["Geometric shapes"] },
+  { date: "11/4", month: "November", type: "class", topic: "Kanko-dori", questions: ["What kind of bird is a kanko-dori?"], answers: ["A cuckoo"] },
+  { date: "11/7", month: "November", type: "class", topic: "The South Pole", questions: ["Which country do you think the South Pole belongs to?"], answers: ["No country"] },
+  { date: "11/11", month: "November", type: "class", topic: "Welwitschia’s desert", questions: ["What desert is the Welwitschia from?"], answers: ["Namib"] },
+  { date: "11/17", month: "November", type: "class", topic: "The origin of “bridal”", questions: ["Alcohol has to do with the roots of the word “bridal.” Do you know how?"], answers: ["Bride ale"] },
+  { date: "11/22", month: "November", type: "class", topic: "An atlas", questions: ["What is an “atlas”?"], answers: ["A book of maps"] },
+  { date: "11/24", month: "November", type: "class", topic: "The Fibonacci sequence", questions: ["What is the sequence 0, 1, 1, 2, 3, 5, 8, 13... called?"], answers: ["Fibonacci sequence"] },
+  { date: "11/25", month: "November", type: "class", topic: "The largest Egyptian pyramid", questions: ["Who is buried in the biggest pyramid in Egypt?"], answers: ["Khufu"] },
+  { date: "11/26", month: "November", type: "class", topic: "Rice cakes", questions: ["Which of these is considered a rice cake?"], answers: ["Mochi"] },
+  { date: "11/28", month: "November", type: "exam", topic: "Finals: French food and figure skating", questions: ["What does French food stem from?", "What does the “figure” in “figure skating” refer to?"], answers: ["Italian food", "Geometric shapes"] },
+  { date: "11/29", month: "November", type: "exam", topic: "Finals: Khufu and atlases", questions: ["Who is buried in the biggest pyramid in Egypt?", "What is a book of maps called?"], answers: ["Khufu", "Atlas"] },
+  { date: "11/30", month: "November", type: "exam", topic: "Finals: bridal and kanko-dori", questions: ["What word has the words “bride ale” as its roots?", "What kind of bird is a kanko-dori?"], answers: ["Bridal", "A cuckoo"] },
+
+  { date: "12/1", month: "December", type: "exam", topic: "Finals: the South Pole and Fibonacci", questions: ["Which country does the South Pole belong to?", "What is the sequence 0, 1, 1, 2, 3, 5, 8, 13... called?"], answers: ["No country", "The Fibonacci sequence"] },
+  { date: "12/2", month: "December", type: "exam", topic: "Finals: the Welwitschia and rice cakes", questions: ["What desert is the Welwitschia found in?", "Which of these is considered a rice cake?"], answers: ["Namib", "Mochi"] },
+  { date: "12/9", month: "December", type: "class", topic: "A polar bear’s fur", questions: ["What color is a fuzzy-wuzzy polar bear’s fur really?"], answers: ["Transparent"] },
+  { date: "12/10", month: "December", type: "class", topic: "Curly or straight hair", questions: ["What determines whether a hair grows curly or straight?"], answers: ["The cross-section"] },
+  { date: "12/17", month: "December", type: "class", topic: "Compassion", questions: ["What is the intent behind the phrase, “Compassion is not for the good of others”?"], answers: ["Compassion makes you look better"] },
+  { date: "12/21", month: "December", type: "class", topic: "Cleopatra", questions: ["Which Cleopatra was known as one of the three most beautiful women in the world?"], answers: ["VII"] },
+
+  { date: "1/10", month: "January", type: "class", topic: "Kagami mochi", questions: ["What are you supposed to put on top of a kagami mochi?"], answers: ["An orange"] },
+  { date: "1/14", month: "January", type: "class", topic: "Toso", questions: ["“Toso” is a traditional New Year’s drink, but what does the name mean?"], answers: ["Bury the demons"] },
+  { date: "1/19", month: "January", type: "class", topic: "The Thai and Vietnamese zodiac", questions: ["In the Thai and Vietnamese zodiacs, which animal is used in place of the rabbit?"], answers: ["Cat"] },
+  { date: "1/25", month: "January", type: "class", topic: "European spring snow", questions: ["What color is the snow that falls in Europe in the spring?"], answers: ["Red"] },
+  { date: "1/30", month: "January", type: "class", topic: "Measurement after a terabyte", questions: ["What is the next unit of measurement up from a terabyte?"], answers: ["Petabyte"] },
+
+  { date: "2/1", month: "February", type: "class", topic: "The pyramids’ original color", questions: ["What color were the pyramids originally?"], answers: ["White"] },
+  { date: "2/6", month: "February", type: "exam", topic: "Advanced exams: the alphabet and pyramid theory", questions: ["The word “alphabet” comes from “alpha” and what other word?", "How was the theory that the pyramids were built by slaves disproven?"], answers: ["Beta", "Attendance logs"] },
+  { date: "2/7", month: "February", type: "exam", topic: "Advanced exams: toso and brain freeze", questions: ["What drink name means “bury demons”?", "What is the medical term for brain freeze?"], answers: ["Toso", "Sphenopalatine ganglioneuralgia"] },
+  { date: "2/8", month: "February", type: "exam", topic: "Advanced exams: the zodiac and jack-o’-lanterns", questions: ["What is the Japanese zodiac equivalent to the cat in the Thai and Vietnamese zodiacs?", "What vegetable was used to make the first jack-o’-lanterns?"], answers: ["Rabbit", "Turnips"] },
+  { date: "2/9", month: "February", type: "exam", topic: "Advanced exams: pyramid color and red snow", questions: ["What color were the pyramids when they were first built?", "What gets mixed with snow in Europe that sometimes causes it to turn red?"], answers: ["White", "The Sahara Desert sand"] },
+];
+
 const askersByDate = {
   "4/12": "Mr. Ushimaru",
   "4/19": "Mr. Hiruta",
@@ -278,6 +362,10 @@ const persona3DatesMissingAskers = persona3Answers.filter((entry) => !persona3As
 if (persona3DatesMissingAskers.length > 0) {
   throw new Error(`Missing Persona 3 Reload question asker for: ${persona3DatesMissingAskers.map((entry) => entry.date).join(", ")}`);
 }
+const persona4AskersByDate = Object.fromEntries(persona4Answers.map((entry) => [
+  entry.date,
+  entry.type === "exam" ? "Exam paper" : "Classroom teacher",
+]));
 
 const searchInput = document.querySelector("#search-input");
 const cardList = document.querySelector("#answer-cards");
@@ -315,16 +403,31 @@ const gameSettings = {
     total: persona3Answers.length,
     footer: "Fan-made study reference. Persona 3 Reload is a game by ATLUS.",
   },
+  persona4: {
+    title: "Persona 4 Golden",
+    brand: "GOLDEN",
+    mark: "P4",
+    eyebrow: "INABA · YASOGAMI HIGH",
+    stamp: "INVESTIGATION",
+    symbol: "◆",
+    source: "https://www.polygon.com/guides/21279165/persona-4-golden-pc-questions-answers-quizzes-exams-midterm-final-classroom/",
+    answerSource: "https://www.polygon.com/guides/21279165/persona-4-golden-pc-questions-answers-quizzes-exams-midterm-final-classroom/",
+    total: persona4Answers.length,
+    footer: "Fan-made study reference. Persona 4 Golden is a game by ATLUS.",
+  },
 };
 
 function getActiveAnswers() {
-  return activeGame === "persona3" ? persona3Answers : answers;
+  if (activeGame === "persona3") return persona3Answers;
+  if (activeGame === "persona4") return persona4Answers;
+  return answers;
 }
 
 function setActiveGame(game) {
   activeGame = game;
   const settings = gameSettings[game];
   document.body.classList.toggle("persona-3", game === "persona3");
+  document.body.classList.toggle("persona-4", game === "persona4");
   document.title = `Classroom Answers — ${settings.title}`;
   document.querySelector("#brand-title").textContent = settings.brand;
   document.querySelectorAll(".footer-brand-title").forEach((element) => {
@@ -340,7 +443,8 @@ function setActiveGame(game) {
   document.querySelector("#source-link").href = settings.source;
   document.querySelector("#footer-source").href = settings.answerSource;
   document.querySelector("#footer-description").textContent = settings.footer;
-  document.querySelector("#theme-color").content = game === "persona3" ? "#091421" : "#111216";
+  document.querySelector("#teacher-source").hidden = game === "persona4";
+  document.querySelector("#theme-color").content = game === "persona3" ? "#091421" : game === "persona4" ? "#17140a" : "#111216";
   gameButtons.forEach((button) => {
     const selected = button.dataset.game === game;
     button.classList.toggle("is-active", selected);
@@ -411,7 +515,11 @@ function renderAnswers() {
         </div>
       </div>`;
     }).join("");
-    const askerMap = activeGame === "persona3" ? persona3AskersByDate : askersByDate;
+    const askerMap = activeGame === "persona3"
+      ? persona3AskersByDate
+      : activeGame === "persona4"
+        ? persona4AskersByDate
+        : askersByDate;
     const askerInfo = `<div class="asker-info">
         <span class="asker-label">${entry.type === "exam" ? "Question source" : "Asked by"}</span>
         <span class="asker-name">${askerMap[entry.date]}</span>

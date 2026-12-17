@@ -45,6 +45,21 @@ body.persona-3 {
     var(--background);
 }
 
+body.persona-4 {
+  --background: #17140a;
+  --surface: #211d10;
+  --surface-raised: #2b2512;
+  --border: #51451c;
+  --text: #fff8df;
+  --muted: #c1b78f;
+  --red: #f3c83e;
+  --red-dark: #c59316;
+  --green: #ffe28a;
+  background:
+    radial-gradient(ellipse at 86% 12%, rgb(226 177 30 / 18%), transparent 29rem),
+    var(--background);
+}
+
 button,
 input {
   font: inherit;
@@ -98,6 +113,11 @@ a {
 
 body.persona-3 .brand-mark {
   background: #45b8f5;
+}
+
+body.persona-4 .brand-mark {
+  background: #f3c83e;
+  color: #211b08;
 }
 
 .brand-muted {
@@ -173,6 +193,10 @@ body.persona-3 .brand-mark {
 
 body.persona-3 .hero::after {
   border-color: rgb(69 184 245 / 16%);
+}
+
+body.persona-4 .hero::after {
+  border-color: rgb(243 200 62 / 20%);
 }
 
 .hero-copy {
@@ -263,6 +287,10 @@ h1 span {
 
 body.persona-3 .hero-stamp {
   border-color: rgb(69 184 245 / 53%);
+}
+
+body.persona-4 .hero-stamp {
+  border-color: rgb(243 200 62 / 58%);
 }
 
 .stamp-symbol {
@@ -584,6 +612,11 @@ body.persona-3 .type-badge.exam {
   color: #8bd5ff;
 }
 
+body.persona-4 .type-badge.exam {
+  border-color: rgb(243 200 62 / 52%);
+  color: #ffe28a;
+}
+
 .empty-state {
   padding: 70px 20px;
   color: var(--muted);
@@ -673,7 +706,7 @@ body.persona-3 .type-badge.exam {
   .game-button {
     flex: 1;
     padding: 9px 6px;
-    font-size: 9px;
+    font-size: 8px;
   }
 
   .source-link {
